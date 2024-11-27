@@ -5,7 +5,9 @@ Nosso jogo foi feito inspirado no filme "Labirinto do Fauno" de 2006, que se pas
 Nessa cena, Ofélia precisa achar uma adaga e seguir algumas regras, sendo elas, voltar antes que o último grão de areia da ampulheta caia e que enquanto lá, não deveria de forma alguma comer algum dos alimentos dispostos no banquete que lá teria. Porém após concluir o que foi pedido, Ofélia pensa não ter problema pegar algumas uvas antes de ir embora e com isso, O Homem Pálido persegue a menina que por pouco consegue retornar para seu quarto por meio de uma porta mágica de Giz.<br>
 Uma importante observação é que as aventuras de Ofélia quando entendidas mais a fundo, são uma forma da menina de fugir de sua realidade dura e complexa, tendo como exemplo, o aumento de suas interações com Fauno após a morte de sua mãe.
 
+<br>![](https://isabelaboscov.com/wp-content/uploads/2015/10/fauno_feat.jpg?w=1038&h=576&crop=1)
+
 ## Descrição do Jogo
 
-aaaaaaaaaaaaaaaaaaaaa
+.
 
