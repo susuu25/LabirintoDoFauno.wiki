@@ -5,4 +5,3 @@
      Nessa cena, Ofélia precisa achar uma adaga e seguir algumas regras, sendo elas, voltar antes que o último grão de areia da ampulheta caia e que enquanto lá, não deveria de forma alguma comer algum dos alimentos dispostos no banquete que lá teria. Porém após concluir o que foi pedido, Ofélia pensa não ter problema pegar algumas uvas antes de ir embora e com isso, O Homem Pálido persegue a menina que por pouco consegue retornar para seu quarto por meio de uma porta mágica de Giz.
      Uma importante observação é que as aventuras de Ofélia quando entendidas mais a fundo, são uma forma da menina de fugir de sua realidade dura e complexa, tendo como exemplo, o aumento de suas interações com Fauno após a morte de sua mãe.
 
-![Ofélia e Fauno](https://cdn.ome.lt/2w7UMJOwcF1VLkzuP0ayDp5YM7w=/1200x630/smart/extras/conteudos/Filmes-05.jpg)
