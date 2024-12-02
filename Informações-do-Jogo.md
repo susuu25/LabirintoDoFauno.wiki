@@ -50,3 +50,5 @@ sensação de confinamento e medo constante na morada de Vidal (Padrasto de Ofé
 
 <br>![image](https://github.com/user-attachments/assets/938c2f7d-2928-4aea-b073-864293929a1c)
 <br>![image](https://github.com/user-attachments/assets/86623f92-b627-4d1b-ad7e-75585df8c352)
+
+## Códigos:
