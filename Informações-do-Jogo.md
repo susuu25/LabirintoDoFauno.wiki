@@ -11,7 +11,7 @@ Tanto no jogo, quanto no filme, ele representa uma ameaça a Ofélia que precisa
 <br>![HomemPálido](https://github.com/user-attachments/assets/7e31c9e8-3be4-4ca3-9b90-016166e9a3ff)
 
 
-## Cenas e Paleta de cores:<br>
+## Cenas e Paleta de cores<br>
 
 A **Paleta de cores** dos nossos cenários segue muito a paleta de cores que observamos no filme.
 <p> Cena do banquete: O mundo mágico apresenta uma paleta mais quente e acolhedora, com cores como verde esmeralda, dourado, marrom e tons naturais. Essas cores simbolizam a natureza e o mundo mítico, criando uma atmosfera de mistério e esperança.
@@ -19,7 +19,7 @@ A **Paleta de cores** dos nossos cenários segue muito a paleta de cores que obs
 sensação de confinamento e medo constante na morada de Vidal (Padrasto de Ofélia e Capitão que persegue os rebeldes no filme).
 
 
-<br>**Cena da mesa de banquete:**
+<br>**Cena da mesa de banquete**
 
 ![image](https://github.com/user-attachments/assets/66e87a7f-04b9-4ecf-94b9-9451dc52e6d4)<br>
 
