@@ -1,4 +1,4 @@
-## Personagens:
+## Personagens
 
 **Ofélia:**<br>
 Sua psique é construída em torno de um mecanismo de defesa que transforma seu mundo interno em uma jornada mítica, onde as dificuldades da vida real se transformam em desafios mágicos. Em nosso jogo, Ofélia, como no filme, come um dos alimentos que estavam no banquete e começa a ser perseguida pelo Homem pálido. Para escapar, ela precisa desviar de todos os obstáculos e chegar na porta de Giz que à transportará para seu quarto, onde enfim, estará segura.
