@@ -54,7 +54,7 @@ sensação de confinamento e medo constante na morada de Vidal (Padrasto de Ofé
 ## Códigos
 
 **Personagem:**<br>
-Criamos essa classe como a base para as funções para o player (Ofélia):<br>
+Criamos essa classe como a base para as funções do player (Ofélia):<br>
 
 Atributos:<br>
 **public float distancia = 5f;**<br>
