@@ -126,3 +126,7 @@ Esse script herda de "Obstaculos", gerencia colisões entre o jogador e alguns o
 Verifica a tag do objeto com o qual o jogador colidiu:<br>
 Se for "comi" (que eu associei aos objetos que são comidas): O jogador é destruído com método "Apagar()" e o jogo reinicia.<br>
 Se for "homi" (associado ao Homem Pálido): O mesmo comportamento acontece (apaga, e reinicia o jogo).
+
+## Diagrama de classes:
+
+<br>![WhatsApp Image 2024-12-01 at 20 52 51](https://github.com/user-attachments/assets/c407aa7d-0d98-448f-ae0b-71601055a99f)
