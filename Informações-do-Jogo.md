@@ -52,3 +52,77 @@ sensação de confinamento e medo constante na morada de Vidal (Padrasto de Ofé
 <br>![image](https://github.com/user-attachments/assets/86623f92-b627-4d1b-ad7e-75585df8c352)
 
 ## Códigos
+
+**Personagem:**<br>
+Criamos essa classe como a base para as funções para o player (Ofélia):<br>
+
+Atributos:<br>
+**public float distancia = 5f;**<br>
+Define a velocidade do movimento do personagem.<br>
+
+**public bool NoChao = false;**<br>
+Vê se o personagem está em colisão com o chão, utilizado na mecânica do pulo.<br>
+
+Métodos:<br>
+**RestartGame()**<br>
+Reinicia a cena atual chamando SceneManager.LoadScene.<br>
+
+**Apagar()**<br>
+Destrói o objeto associado (no caso a Ofélia) com **Destroy(gameObject)**, e chama **RestartGame()** para reiniciar a cena.<br>
+
+**TrocarCena()**
+Muda para a próxima cena, chamada **"CenaDoQuarto"**.<br>
+
+**Obstáculos:**<br>
+Está classe é parecida com a classe "Personagem", mas aqui está associada aos obstáculos. Os obstáculos também têm os métodos RestartGame e Apagar, mas envés de um código de movimentação, eles tem um de colisão.<br>
+
+Métodos:<br>
+*RestartGame()**<br>
+Reinicia a cena atual chamando SceneManager.LoadScene.<br>
+
+**Apagar()**<br>
+Destrói o objeto associado (no caso a Ofélia) com **Destroy(gameObject)**, e chama **RestartGame()** para reiniciar a cena.<br>
+
+**Movimentação Player:**<br>
+Este script herda da Personagem e adiciona a movimentação e interação do jogador.<br>
+
+Atributos:<br>
+**Vector3 m;**<br>
+Esse atributo é um vetor tridimensional usado para armazenar a movimentação do player pelo mapa.<br>
+
+**float percurso;**<br>
+Controla a velocidade ajustada durante a movimentação.<br>
+
+Métodos:<br>
+**Start()**<br>
+Define a posição inicial do jogador no espaço 3D com m.Set.<br>
+Ajusta a velocidade de "distancia" dividindo-a por 5.<br>
+
+**OnCollisionEnter(Collision collision)**<br>
+Verifica colisões do jogador com outros objetos.<br>
+Caso colida com um objeto de tag "mesa", o atributo NoChao é configurado como true, indicando que o personagem pode pular (usei isso para evitar que o personagem saísse voando pela cena, e para evitar os pulos duplos).<br>
+
+**Update()**<br>
+Irei dividir o método "Update" em 2 partes, para ficar mais fácil de explicar.<br>
+
+**Movimentação:**<br>
+Usa transform.Translate para mover o jogador:<br>
+W ou UpArrow: Move para frente.<br>
+S ou DownArrow: Move para trás.<br>
+D ou RightArrow: Move para a direita.<br>
+A ou LeftArrow: Move para a esquerda.<br>
+Space: Faz o personagem pular (subir), mas só se estiver em colisão com o chão.<br>
+
+**Condicionais:**<br>
+Se o personagem ultrapassar alguns pontos específicos, algumas ações serão tomadas.<br>
+Se o personagem ficar abaixo de 0, em m.y, o método "RestartGame()", e "Apagar()", serão ativados.<br>
+Se o personagem ultrapassar o limite de -300, no eixo z, ele (o player) será teletransportado para outra cena, a cena final do jogo.<br>
+
+**Colisão:**<br>
+Esse script herda de "Obstaculos", gerencia colisões entre o jogador e alguns objetos específicos do jogo:<br>
+
+**Métodos:**<br>
+**OnCollisionEnter(Collision collision)**<br>
+Verifica a tag do objeto com o qual o jogador colidiu:<br>
+Se for "comi" (que eu associei aos objetos que são comidas): O jogador é destruído com método "Apagar()" e o jogo reinicia.<br>
+Se for "homi" (associado ao Homem Pálido): O mesmo comportamento acontece (apaga, e reinicia o jogo).
