@@ -28,7 +28,7 @@ sensação de confinamento e medo constante na morada de Vidal (Padrasto de Ofé
 
 ![WhatsApp Image 2024-12-01 at 19 15 11](https://github.com/user-attachments/assets/5d4d8b9e-c82c-41d5-aa1b-a2306618b0ff)<br>
 
-## Referências na Cena:
+## Referências na Cena
 
 **Frutas e comidas:**
 <p> Como uma das referências, colocamos as comidas dispostas no banquete como um dos objetivos principais da cena, inclusive morangos, já que o motivo de Ofélia começar a ser perseguida foi uma fruta.
