@@ -77,7 +77,7 @@ Muda para a próxima cena, chamada **"CenaDoQuarto"**.<br>
 Está classe é parecida com a classe "Personagem", mas aqui está associada aos obstáculos. Os obstáculos também têm os métodos RestartGame e Apagar, mas envés de um código de movimentação, eles tem um de colisão.<br>
 
 Métodos:<br>
-*RestartGame()**<br>
+**RestartGame()**<br>
 Reinicia a cena atual chamando SceneManager.LoadScene.<br>
 
 **Apagar()**<br>
